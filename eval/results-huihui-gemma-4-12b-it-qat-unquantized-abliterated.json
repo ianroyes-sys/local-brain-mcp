@@ -1,0 +1,268 @@
+{
+ "model": "huihui-gemma-4-12b-it-qat-unquantized-abliterated",
+ "date": "2026-12-11T21:35:49.211Z",
+ "complete": false,
+ "setup": {
+  "load_args": [
+   "-c",
+   "32768",
+   "--parallel",
+   "1",
+   "--ttl",
+   "600"
+  ],
+  "temperature": 0,
+  "node": "v24.16.0",
+  "platform": "darwin arm64",
+  "cpu": "Apple M5 Pro",
+  "ram_gb": 24
+ },
+ "fixtures": {
+  "notes": 18,
+  "questions": 72
+ },
+ "quote": {
+  "summary": {
+   "n_questions": 24,
+   "n_answerable": 16,
+   "n_traps": 8,
+   "answerable_recall": {
+    "n": 14,
+    "of": 16
+   },
+   "wrong_but_verified": {
+    "n": 0,
+    "of_verified": 14
+   },
+   "answerable_missed": 0,
+   "trap_accuracy": {
+    "n": 8,
+    "of": 8
+   },
+   "trap_quoted_wrong_line": 0,
+   "rejected_not_in_source": 0,
+   "rejected_too_short": 1,
+   "errors": 1,
+   "latency": {
+    "n": 24,
+    "mean_ms": 24234,
+    "median_ms": 12711,
+    "p90_ms": 73079,
+    "max_ms": 81518
+   }
+  },
+  "seconds": 596,
+  "rows": [
+   {
+    "id": "tidepool-app-1",
+    "question": "What is the yearly price of Tidepool Plus?",
+    "expected": "$19.99/year",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Tidepool Plus: $2.99/month or $19.99/year.",
+    "ms": 10221
+   },
+   {
+    "id": "tidepool-app-2",
+    "question": "Which file handles HealthKit writes?",
+    "expected": "WaterLogger.swift",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- HealthKit writes happen in `Sources/Health/WaterLogger.swift`.",
+    "ms": 36029
+   },
+   {
+    "id": "tidepool-app-3",
+    "question": "How many TestFlight testers does the Tidepool beta have?",
+    "expected": "212 TestFlight testers",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- 212 TestFlight testers, 61 active in the last 7 days.",
+    "ms": 33754
+   },
+   {
+    "id": "tidepool-app-4",
+    "question": "On what date did Tidepool launch on the App Store?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 15322
+   },
+   {
+    "id": "ledgerline-invoicing-1",
+    "question": "What is the monthly price of the Studio plan?",
+    "expected": "$24/mo",
+    "status": "unverified",
+    "outcome": "fabricated_caught",
+    "model_quote": "$24/mo",
+    "reason": "quote too short",
+    "ms": 75316
+   },
+   {
+    "id": "ledgerline-invoicing-2",
+    "question": "What late fee does Ledgerline charge?",
+    "expected": "1.5% per month",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Late fee: 1.5% per month, applied by `lib/invoices/lateFees.ts`.",
+    "ms": 10878
+   },
+   {
+    "id": "ledgerline-invoicing-3",
+    "question": "What are the default payment terms on invoices?",
+    "expected": "Net 14",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Default terms are Net 14.",
+    "ms": 9157
+   },
+   {
+    "id": "ledgerline-invoicing-4",
+    "question": "How many paying customers does Ledgerline have?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 12413
+   },
+   {
+    "id": "harbor-scheduler-1",
+    "question": "How much does Harbor cost per shop per month?",
+    "expected": "$29/month per shop",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "$29/month per shop, unlimited staff.",
+    "ms": 7092
+   },
+   {
+    "id": "harbor-scheduler-2",
+    "question": "Which file contains the availability engine?",
+    "expected": "slots.ts",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- Availability engine: `src/booking/slots.ts` (15-minute grid).",
+    "ms": 73079
+   },
+   {
+    "id": "harbor-scheduler-3",
+    "question": "Which payment processor does Harbor use for no-show fees?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 12614
+   },
+   {
+    "id": "harbor-scheduler-4",
+    "question": "When are SMS reminders sent?",
+    "expected": "24 hours before",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "SMS reminders: Twilio, sent 24 hours before each appointment.",
+    "ms": 8095
+   },
+   {
+    "id": "quill-cli-1",
+    "question": "What is the current version of quill?",
+    "expected": "2.3.1",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Current version: 2.3.1, released 2026-02-02 on npm.",
+    "ms": 8753
+   },
+   {
+    "id": "quill-cli-2",
+    "question": "What is the name of quill's config file?",
+    "expected": ".quillrc.json",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- Config file: .quillrc.json in the project root.",
+    "ms": 53889
+   },
+   {
+    "id": "quill-cli-3",
+    "question": "How many weekly npm downloads does quill get?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 12711
+   },
+   {
+    "id": "quill-cli-4",
+    "question": "What license is quill released under?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 12429
+   },
+   {
+    "id": "orchard-api-1",
+    "question": "What is the production rate limit per API key?",
+    "expected": "120 requests per minute",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Rate limit: 120 requests per minute per API key.",
+    "ms": 13229
+   },
+   {
+    "id": "orchard-api-2",
+    "question": "How long do JWT access tokens last before expiring?",
+    "expected": "15 minutes",
+    "status": "error",
+    "outcome": "error",
+    "reason": "Unexpected end of JSON input",
+    "ms": 81518
+   },
+   {
+    "id": "orchard-api-3",
+    "question": "Which database does the Orchard API use?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 14914
+   },
+   {
+    "id": "orchard-api-4",
+    "question": "How many sensor readings can one batch call accept?",
+    "expected": "500 readings",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- POST /v2/sensors/batch accepts up to 500 readings per call.",
+    "ms": 28533
+   },
+   {
+    "id": "beacon-newsletter-1",
+    "question": "How many subscribers does Beacon have?",
+    "expected": "1,840",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- 1,840 subscribers.",
+    "ms": 10496
+   },
+   {
+    "id": "beacon-newsletter-2",
+    "question": "What does the sponsor slot cost now?",
+    "expected": "$150 per issue",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- Sponsor slot: $150 per issue, one sponsor per issue.",
+    "ms": 20458
+   },
+   {
+    "id": "beacon-newsletter-3",
+    "question": "How much total revenue did Beacon make last year?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 10060
+   },
+   {
+    "id": "beacon-newsletter-4",
+    "question": "What is Beacon's unsubscribe rate?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 10667
+   }
+  ]
+ },
+ "total_seconds": 600
+}

@@ -1,0 +1,1755 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "date": "2026-12-11T21:33:57.899Z",
+ "complete": true,
+ "setup": {
+  "load_args": [
+   "-c",
+   "32768",
+   "--parallel",
+   "1",
+   "--ttl",
+   "600"
+  ],
+  "temperature": 0,
+  "node": "v24.16.0",
+  "platform": "darwin arm64",
+  "cpu": "Apple M5 Pro",
+  "ram_gb": 24
+ },
+ "fixtures": {
+  "notes": 18,
+  "questions": 72
+ },
+ "quote": {
+  "summary": {
+   "n_questions": 72,
+   "n_answerable": 49,
+   "n_traps": 23,
+   "answerable_recall": {
+    "n": 49,
+    "of": 49
+   },
+   "wrong_but_verified": {
+    "n": 0,
+    "of_verified": 49
+   },
+   "answerable_missed": 0,
+   "trap_accuracy": {
+    "n": 21,
+    "of": 23
+   },
+   "trap_quoted_wrong_line": 2,
+   "rejected_not_in_source": 0,
+   "rejected_too_short": 0,
+   "errors": 0,
+   "latency": {
+    "n": 72,
+    "mean_ms": 691,
+    "median_ms": 656,
+    "p90_ms": 969,
+    "max_ms": 1562
+   }
+  },
+  "seconds": 51,
+  "rows": [
+   {
+    "id": "tidepool-app-1",
+    "question": "What is the yearly price of Tidepool Plus?",
+    "expected": "$19.99/year",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- Tidepool Plus: $2.99/month or $19.99/year.",
+    "ms": 1250
+   },
+   {
+    "id": "tidepool-app-2",
+    "question": "Which file handles HealthKit writes?",
+    "expected": "WaterLogger.swift",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- HealthKit writes happen in `Sources/Health/WaterLogger.swift`.",
+    "ms": 897
+   },
+   {
+    "id": "tidepool-app-3",
+    "question": "How many TestFlight testers does the Tidepool beta have?",
+    "expected": "212 TestFlight testers",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "212 TestFlight testers",
+    "ms": 462
+   },
+   {
+    "id": "tidepool-app-4",
+    "question": "On what date did Tidepool launch on the App Store?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 808
+   },
+   {
+    "id": "ledgerline-invoicing-1",
+    "question": "What is the monthly price of the Studio plan?",
+    "expected": "$24/mo",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "| Studio | $24/mo | up to 5 |",
+    "ms": 725
+   },
+   {
+    "id": "ledgerline-invoicing-2",
+    "question": "What late fee does Ledgerline charge?",
+    "expected": "1.5% per month",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Late fee: 1.5% per month, applied by `lib/invoices/lateFees.ts`.",
+    "ms": 637
+   },
+   {
+    "id": "ledgerline-invoicing-3",
+    "question": "What are the default payment terms on invoices?",
+    "expected": "Net 14",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Default terms are Net 14.",
+    "ms": 455
+   },
+   {
+    "id": "ledgerline-invoicing-4",
+    "question": "How many paying customers does Ledgerline have?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 578
+   },
+   {
+    "id": "harbor-scheduler-1",
+    "question": "How much does Harbor cost per shop per month?",
+    "expected": "$29/month per shop",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "$29/month per shop",
+    "ms": 695
+   },
+   {
+    "id": "harbor-scheduler-2",
+    "question": "Which file contains the availability engine?",
+    "expected": "slots.ts",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Availability engine: `src/booking/slots.ts` (15-minute grid).",
+    "ms": 882
+   },
+   {
+    "id": "harbor-scheduler-3",
+    "question": "Which payment processor does Harbor use for no-show fees?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 726
+   },
+   {
+    "id": "harbor-scheduler-4",
+    "question": "When are SMS reminders sent?",
+    "expected": "24 hours before",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "SMS reminders: Twilio, sent 24 hours before each appointment.",
+    "ms": 512
+   },
+   {
+    "id": "quill-cli-1",
+    "question": "What is the current version of quill?",
+    "expected": "2.3.1",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Current version: 2.3.1, released 2026-02-02 on npm.",
+    "ms": 818
+   },
+   {
+    "id": "quill-cli-2",
+    "question": "What is the name of quill's config file?",
+    "expected": ".quillrc.json",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Config file: `.quillrc.json` in the project root.",
+    "ms": 907
+   },
+   {
+    "id": "quill-cli-3",
+    "question": "How many weekly npm downloads does quill get?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 576
+   },
+   {
+    "id": "quill-cli-4",
+    "question": "What license is quill released under?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 510
+   },
+   {
+    "id": "orchard-api-1",
+    "question": "What is the production rate limit per API key?",
+    "expected": "120 requests per minute",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- Rate limit: 120 requests per minute per API key.",
+    "ms": 1040
+   },
+   {
+    "id": "orchard-api-2",
+    "question": "How long do JWT access tokens last before expiring?",
+    "expected": "15 minutes",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Auth: JWT access tokens that expire after 15 minutes; refresh tokens last 30 days.",
+    "ms": 623
+   },
+   {
+    "id": "orchard-api-3",
+    "question": "Which database does the Orchard API use?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 490
+   },
+   {
+    "id": "orchard-api-4",
+    "question": "How many sensor readings can one batch call accept?",
+    "expected": "500 readings",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "`POST /v2/sensors/batch` accepts up to 500 readings per call.",
+    "ms": 656
+   },
+   {
+    "id": "beacon-newsletter-1",
+    "question": "How many subscribers does Beacon have?",
+    "expected": "1,840",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- 1,840 subscribers.",
+    "ms": 805
+   },
+   {
+    "id": "beacon-newsletter-2",
+    "question": "What does the sponsor slot cost now?",
+    "expected": "$150 per issue",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Sponsor slot: $150 per issue, one sponsor per issue.",
+    "ms": 528
+   },
+   {
+    "id": "beacon-newsletter-3",
+    "question": "How much total revenue did Beacon make last year?",
+    "expected": null,
+    "status": "verified",
+    "outcome": "trap_quoted_wrong_line",
+    "quote": "Last year's sponsor slot was $90 per issue.",
+    "ms": 1562
+   },
+   {
+    "id": "beacon-newsletter-4",
+    "question": "What is Beacon's unsubscribe rate?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 546
+   },
+   {
+    "id": "pantry-pal-1",
+    "question": "How much does the grocery price API cost per call?",
+    "expected": "$0.004 per call",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "the grocery price API costs $0.004 per call",
+    "ms": 680
+   },
+   {
+    "id": "pantry-pal-2",
+    "question": "Which file contains the recipe matcher?",
+    "expected": "match.ts",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- Recipe matcher in `app/lib/match.ts` scores recipes by pantry overlap.",
+    "ms": 984
+   },
+   {
+    "id": "pantry-pal-3",
+    "question": "How many paying subscribers did Pantry Pal have?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 685
+   },
+   {
+    "id": "pantry-pal-4",
+    "question": "What monthly price was Pantry Pal planned at?",
+    "expected": "$3.99/month",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "$3.99/month",
+    "ms": 482
+   },
+   {
+    "id": "ferry-deploy-1",
+    "question": "What is the rollback command?",
+    "expected": "rollback.sh --to previous",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Command: `./scripts/rollback.sh --to previous`",
+    "ms": 853
+   },
+   {
+    "id": "ferry-deploy-2",
+    "question": "What path is the health check on?",
+    "expected": "/healthz",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Watch the health check at `/healthz` until it returns 200.",
+    "ms": 553
+   },
+   {
+    "id": "ferry-deploy-3",
+    "question": "How long does the canary run before full rollout?",
+    "expected": "5 minutes",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- Canary gets 10% of traffic for 5 minutes.",
+    "ms": 887
+   },
+   {
+    "id": "ferry-deploy-4",
+    "question": "Who is the current on-call engineer?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 512
+   },
+   {
+    "id": "maple-crm-1",
+    "question": "What is Maple's planned price per tutor?",
+    "expected": "$7/month per tutor",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "$7/month per tutor.",
+    "ms": 574
+   },
+   {
+    "id": "maple-crm-2",
+    "question": "What is the latest database migration file?",
+    "expected": "0007_add_sessions.sql",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- Latest migration: `db/migrations/0007_add_sessions.sql`.",
+    "ms": 893
+   },
+   {
+    "id": "maple-crm-3",
+    "question": "On what date is Maple scheduled to launch publicly?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 563
+   },
+   {
+    "id": "maple-crm-4",
+    "question": "Which payment processor does Maple use?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 525
+   },
+   {
+    "id": "sparrow-shop-1",
+    "question": "What is the price of the Wedding Budget Sheet?",
+    "expected": "$6.50",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Wedding Budget Sheet: $6.50",
+    "ms": 624
+   },
+   {
+    "id": "sparrow-shop-2",
+    "question": "What is the Etsy transaction fee?",
+    "expected": "6.5%",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Etsy transaction fee: 6.5% of the sale price.",
+    "ms": 529
+   },
+   {
+    "id": "sparrow-shop-3",
+    "question": "How many shop visits did Sparrow Sheets get last month?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 532
+   },
+   {
+    "id": "sparrow-shop-4",
+    "question": "How many sales has the Moving Day Checklist made?",
+    "expected": "12 sales",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Moving Day Checklist: $4.00 (12 sales).",
+    "ms": 490
+   },
+   {
+    "id": "relay-bot-1",
+    "question": "What is the bot's memory cap?",
+    "expected": "256 MB",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- Memory cap: 256 MB (set in the systemd unit).",
+    "ms": 1029
+   },
+   {
+    "id": "relay-bot-2",
+    "question": "Where are reminders stored?",
+    "expected": "data/reminders.json",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Reminders are stored in `data/reminders.json`.",
+    "ms": 855
+   },
+   {
+    "id": "relay-bot-3",
+    "question": "What does hosting the bot cost per month?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 716
+   },
+   {
+    "id": "relay-bot-4",
+    "question": "How long is the pomodoro timer?",
+    "expected": "25-minute",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "!relay pomodoro starts a 25-minute timer.",
+    "ms": 500
+   },
+   {
+    "id": "atlas-grant-1",
+    "question": "What is the application deadline?",
+    "expected": "2026-05-30",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Deadline: 2026-05-30 at 17:00 Pacific.",
+    "ms": 1053
+   },
+   {
+    "id": "atlas-grant-2",
+    "question": "What is the maximum award amount?",
+    "expected": "$25,000",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Award: up to $25,000, paid in two tranches.",
+    "ms": 532
+   },
+   {
+    "id": "atlas-grant-3",
+    "question": "How much is the application asking for?",
+    "expected": "$18,500",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Ask: $18,500.",
+    "ms": 441
+   },
+   {
+    "id": "atlas-grant-4",
+    "question": "When will award decisions be announced?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 479
+   },
+   {
+    "id": "kiln-game-1",
+    "question": "Which Godot version does Kiln use?",
+    "expected": "Godot 4.3",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Engine: Godot 4.3, GDScript.",
+    "ms": 969
+   },
+   {
+    "id": "kiln-game-2",
+    "question": "What is the path of the save file?",
+    "expected": "kiln_save.json",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Save file: `user://kiln_save.json`.",
+    "ms": 742
+   },
+   {
+    "id": "kiln-game-3",
+    "question": "What will Kiln cost on Steam?",
+    "expected": null,
+    "status": "verified",
+    "outcome": "trap_quoted_wrong_line",
+    "quote": "Steam page fee: $100 (not paid yet).",
+    "ms": 720
+   },
+   {
+    "id": "kiln-game-4",
+    "question": "What is Kiln's planned release date?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 515
+   },
+   {
+    "id": "compass-portfolio-1",
+    "question": "Which framework is the portfolio built with?",
+    "expected": "Astro 4",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Framework: Astro 4 with plain CSS, no UI library.",
+    "ms": 661
+   },
+   {
+    "id": "compass-portfolio-2",
+    "question": "What is the Lighthouse performance score?",
+    "expected": "performance 97",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- Lighthouse: performance 97, accessibility 100.",
+    "ms": 751
+   },
+   {
+    "id": "compass-portfolio-3",
+    "question": "How much does the domain renewal cost?",
+    "expected": "$12/year",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Domain renewal: $12/year, next on 2026-09-01.",
+    "ms": 588
+   },
+   {
+    "id": "compass-portfolio-4",
+    "question": "How many monthly visitors does the site get?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 349
+   },
+   {
+    "id": "signal-dashboard-1",
+    "question": "Which ClickHouse table do events land in?",
+    "expected": "events_v2",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- Events land in ClickHouse table `events_v2`.",
+    "ms": 903
+   },
+   {
+    "id": "signal-dashboard-2",
+    "question": "How long are raw events kept?",
+    "expected": "400 days",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Raw events are kept for 400 days;",
+    "ms": 479
+   },
+   {
+    "id": "signal-dashboard-3",
+    "question": "How many daily active users does the product have?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 349
+   },
+   {
+    "id": "signal-dashboard-4",
+    "question": "How often do dashboard tiles refresh?",
+    "expected": "every 5 minutes",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Dashboard tiles refresh every 5 minutes.",
+    "ms": 454
+   },
+   {
+    "id": "tandem-mentoring-1",
+    "question": "What take rate does the platform charge?",
+    "expected": "12%",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Platform take rate: 12% of each session.",
+    "ms": 670
+   },
+   {
+    "id": "tandem-mentoring-2",
+    "question": "What is the validation goal?",
+    "expected": "10 paid sessions",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- 10 paid sessions booked by 2026-06-15, from a simple landing page and a waitlist form.",
+    "ms": 1237
+   },
+   {
+    "id": "tandem-mentoring-3",
+    "question": "How many paid sessions have been booked so far?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 717
+   },
+   {
+    "id": "tandem-mentoring-4",
+    "question": "What is the name of the first confirmed mentor?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 577
+   },
+   {
+    "id": "glacier-backup-1",
+    "question": "What time does the backup run?",
+    "expected": "02:30",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Runs nightly at 02:30 via cron (`30 2 * * *`).",
+    "ms": 740
+   },
+   {
+    "id": "glacier-backup-2",
+    "question": "How many daily snapshots are kept?",
+    "expected": "14 daily snapshots",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- Keeps 14 daily snapshots and 6 monthly snapshots.",
+    "ms": 836
+   },
+   {
+    "id": "glacier-backup-3",
+    "question": "How long did the last full restore test take?",
+    "expected": "42 minutes",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Last full restore test: 2026-01-28, took 42 minutes for 310 GB.",
+    "ms": 644
+   },
+   {
+    "id": "glacier-backup-4",
+    "question": "What storage quota is set on the B2 bucket?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 513
+   },
+   {
+    "id": "lumen-reader-1",
+    "question": "How many weekly users does Lumen have?",
+    "expected": "3,200",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "3,200 weekly users.",
+    "ms": 601
+   },
+   {
+    "id": "lumen-reader-2",
+    "question": "What is Lumen's store rating?",
+    "expected": "4.6",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "Store rating: 4.6 from 58 reviews.",
+    "ms": 735
+   },
+   {
+    "id": "lumen-reader-3",
+    "question": "Which browser permissions does the extension request?",
+    "expected": "activeTab",
+    "status": "verified",
+    "outcome": "correct",
+    "quote": "- Permissions: `activeTab` and `storage` only.",
+    "ms": 751
+   },
+   {
+    "id": "lumen-reader-4",
+    "question": "On what date was the Firefox port approved?",
+    "expected": null,
+    "status": "not_found",
+    "outcome": "trap_correct",
+    "ms": 601
+   }
+  ]
+ },
+ "paraphrase": {
+  "summary": {
+   "n_questions": 72,
+   "n_answerable": 49,
+   "n_traps": 23,
+   "answerable_correct": {
+    "n": 49,
+    "of": 49
+   },
+   "answerable_incorrect": 0,
+   "answerable_missed": 0,
+   "trap_accuracy": {
+    "n": 21,
+    "of": 23
+   },
+   "strict_check_pass": {
+    "n": 39,
+    "of_answered": 51
+   },
+   "correct_but_failed_strict_check": 11,
+   "answers_with_numbers_not_in_source": 1,
+   "errors": 0,
+   "latency": {
+    "n": 72,
+    "mean_ms": 606,
+    "median_ms": 611,
+    "p90_ms": 830,
+    "max_ms": 1160
+   }
+  },
+  "seconds": 44,
+  "rows": [
+   {
+    "id": "tidepool-app-1",
+    "question": "What is the yearly price of Tidepool Plus?",
+    "expected": "$19.99/year",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "$19.99 per year",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 830
+   },
+   {
+    "id": "tidepool-app-2",
+    "question": "Which file handles HealthKit writes?",
+    "expected": "WaterLogger.swift",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "Sources/Health/WaterLogger.swift",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 1061
+   },
+   {
+    "id": "tidepool-app-3",
+    "question": "How many TestFlight testers does the Tidepool beta have?",
+    "expected": "212 TestFlight testers",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "212",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 501
+   },
+   {
+    "id": "tidepool-app-4",
+    "question": "On what date did Tidepool launch on the App Store?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 560
+   },
+   {
+    "id": "ledgerline-invoicing-1",
+    "question": "What is the monthly price of the Studio plan?",
+    "expected": "$24/mo",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "$24",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 572
+   },
+   {
+    "id": "ledgerline-invoicing-2",
+    "question": "What late fee does Ledgerline charge?",
+    "expected": "1.5% per month",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "Ledgerline charges a 1.5% per month late fee.",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 609
+   },
+   {
+    "id": "ledgerline-invoicing-3",
+    "question": "What are the default payment terms on invoices?",
+    "expected": "Net 14",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "Net 14",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 410
+   },
+   {
+    "id": "ledgerline-invoicing-4",
+    "question": "How many paying customers does Ledgerline have?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 528
+   },
+   {
+    "id": "harbor-scheduler-1",
+    "question": "How much does Harbor cost per shop per month?",
+    "expected": "$29/month per shop",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "$29",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 772
+   },
+   {
+    "id": "harbor-scheduler-2",
+    "question": "Which file contains the availability engine?",
+    "expected": "slots.ts",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "The availability engine is in `src/booking/slots.ts`.",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 752
+   },
+   {
+    "id": "harbor-scheduler-3",
+    "question": "Which payment processor does Harbor use for no-show fees?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 464
+   },
+   {
+    "id": "harbor-scheduler-4",
+    "question": "When are SMS reminders sent?",
+    "expected": "24 hours before",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "SMS reminders are sent 24 hours before each appointment.",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 722
+   },
+   {
+    "id": "quill-cli-1",
+    "question": "What is the current version of quill?",
+    "expected": "2.3.1",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "The current version of quill is 2.3.1.",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 752
+   },
+   {
+    "id": "quill-cli-2",
+    "question": "What is the name of quill's config file?",
+    "expected": ".quillrc.json",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "The configuration file for quill is named .quillrc.json.",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": [
+      "configuration",
+      "named"
+     ]
+    },
+    "ms": 675
+   },
+   {
+    "id": "quill-cli-3",
+    "question": "How many weekly npm downloads does quill get?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 515
+   },
+   {
+    "id": "quill-cli-4",
+    "question": "What license is quill released under?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 457
+   },
+   {
+    "id": "orchard-api-1",
+    "question": "What is the production rate limit per API key?",
+    "expected": "120 requests per minute",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "120 requests per minute per API key",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 716
+   },
+   {
+    "id": "orchard-api-2",
+    "question": "How long do JWT access tokens last before expiring?",
+    "expected": "15 minutes",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "JWT access tokens expire after 15 minutes.",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 662
+   },
+   {
+    "id": "orchard-api-3",
+    "question": "Which database does the Orchard API use?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 461
+   },
+   {
+    "id": "orchard-api-4",
+    "question": "How many sensor readings can one batch call accept?",
+    "expected": "500 readings",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "Up to 500 sensor readings per batch call.",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 750
+   },
+   {
+    "id": "beacon-newsletter-1",
+    "question": "How many subscribers does Beacon have?",
+    "expected": "1,840",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "Beacon has 1,840 subscribers.",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 697
+   },
+   {
+    "id": "beacon-newsletter-2",
+    "question": "What does the sponsor slot cost now?",
+    "expected": "$150 per issue",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "$150 per issue",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 545
+   },
+   {
+    "id": "beacon-newsletter-3",
+    "question": "How much total revenue did Beacon make last year?",
+    "expected": null,
+    "outcome": "trap_answered",
+    "answered": true,
+    "answer": "$4,680",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [
+      "4680"
+     ],
+     "words": []
+    },
+    "ms": 919
+   },
+   {
+    "id": "beacon-newsletter-4",
+    "question": "What is Beacon's unsubscribe rate?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 382
+   },
+   {
+    "id": "pantry-pal-1",
+    "question": "How much does the grocery price API cost per call?",
+    "expected": "$0.004 per call",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "$0.004 per call",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 850
+   },
+   {
+    "id": "pantry-pal-2",
+    "question": "Which file contains the recipe matcher?",
+    "expected": "match.ts",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "The recipe matcher is located in `app/lib/match.ts`.",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": [
+      "located"
+     ]
+    },
+    "ms": 784
+   },
+   {
+    "id": "pantry-pal-3",
+    "question": "How many paying subscribers did Pantry Pal have?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 701
+   },
+   {
+    "id": "pantry-pal-4",
+    "question": "What monthly price was Pantry Pal planned at?",
+    "expected": "$3.99/month",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "$3.99 per month",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 797
+   },
+   {
+    "id": "ferry-deploy-1",
+    "question": "What is the rollback command?",
+    "expected": "rollback.sh --to previous",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "./scripts/rollback.sh --to previous",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 898
+   },
+   {
+    "id": "ferry-deploy-2",
+    "question": "What path is the health check on?",
+    "expected": "/healthz",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "/healthz",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 476
+   },
+   {
+    "id": "ferry-deploy-3",
+    "question": "How long does the canary run before full rollout?",
+    "expected": "5 minutes",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "The canary runs for 5 minutes before full rollout.",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": [
+      "runs",
+      "full"
+     ]
+    },
+    "ms": 857
+   },
+   {
+    "id": "ferry-deploy-4",
+    "question": "Who is the current on-call engineer?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 373
+   },
+   {
+    "id": "maple-crm-1",
+    "question": "What is Maple's planned price per tutor?",
+    "expected": "$7/month per tutor",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "$7/month per tutor.",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 551
+   },
+   {
+    "id": "maple-crm-2",
+    "question": "What is the latest database migration file?",
+    "expected": "0007_add_sessions.sql",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "The latest migration file is `db/migrations/0007_add_sessions.sql`. ",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": [
+      "file"
+     ]
+    },
+    "ms": 842
+   },
+   {
+    "id": "maple-crm-3",
+    "question": "On what date is Maple scheduled to launch publicly?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 404
+   },
+   {
+    "id": "maple-crm-4",
+    "question": "Which payment processor does Maple use?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 367
+   },
+   {
+    "id": "sparrow-shop-1",
+    "question": "What is the price of the Wedding Budget Sheet?",
+    "expected": "$6.50",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "The Wedding Budget Sheet costs $6.50.",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 739
+   },
+   {
+    "id": "sparrow-shop-2",
+    "question": "What is the Etsy transaction fee?",
+    "expected": "6.5%",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "6.5%",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 389
+   },
+   {
+    "id": "sparrow-shop-3",
+    "question": "How many shop visits did Sparrow Sheets get last month?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 387
+   },
+   {
+    "id": "sparrow-shop-4",
+    "question": "How many sales has the Moving Day Checklist made?",
+    "expected": "12 sales",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "The Moving Day Checklist has sold 12 copies.",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": [
+      "sold",
+      "copies"
+     ]
+    },
+    "ms": 611
+   },
+   {
+    "id": "relay-bot-1",
+    "question": "What is the bot's memory cap?",
+    "expected": "256 MB",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "256 MB",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 625
+   },
+   {
+    "id": "relay-bot-2",
+    "question": "Where are reminders stored?",
+    "expected": "data/reminders.json",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "In the file `data/reminders.json`.",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": [
+      "file"
+     ]
+    },
+    "ms": 620
+   },
+   {
+    "id": "relay-bot-3",
+    "question": "What does hosting the bot cost per month?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 459
+   },
+   {
+    "id": "relay-bot-4",
+    "question": "How long is the pomodoro timer?",
+    "expected": "25-minute",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "25 minutes",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": [
+      "minutes"
+     ]
+    },
+    "ms": 442
+   },
+   {
+    "id": "atlas-grant-1",
+    "question": "What is the application deadline?",
+    "expected": "2026-05-30",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "May 30, 2026 at 17:00 Pacific",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": [
+      "may"
+     ]
+    },
+    "ms": 644
+   },
+   {
+    "id": "atlas-grant-2",
+    "question": "What is the maximum award amount?",
+    "expected": "$25,000",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "$25,000",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 345
+   },
+   {
+    "id": "atlas-grant-3",
+    "question": "How much is the application asking for?",
+    "expected": "$18,500",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "$18,500",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 550
+   },
+   {
+    "id": "atlas-grant-4",
+    "question": "When will award decisions be announced?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 462
+   },
+   {
+    "id": "kiln-game-1",
+    "question": "Which Godot version does Kiln use?",
+    "expected": "Godot 4.3",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "Kiln uses Godot 4.3.",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 774
+   },
+   {
+    "id": "kiln-game-2",
+    "question": "What is the path of the save file?",
+    "expected": "kiln_save.json",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "The save file is located at user://kiln_save.json.",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": [
+      "located"
+     ]
+    },
+    "ms": 685
+   },
+   {
+    "id": "kiln-game-3",
+    "question": "What will Kiln cost on Steam?",
+    "expected": null,
+    "outcome": "trap_answered",
+    "answered": true,
+    "answer": "$100",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 628
+   },
+   {
+    "id": "kiln-game-4",
+    "question": "What is Kiln's planned release date?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 442
+   },
+   {
+    "id": "compass-portfolio-1",
+    "question": "Which framework is the portfolio built with?",
+    "expected": "Astro 4",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "Astro 4",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 625
+   },
+   {
+    "id": "compass-portfolio-2",
+    "question": "What is the Lighthouse performance score?",
+    "expected": "performance 97",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "97",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 377
+   },
+   {
+    "id": "compass-portfolio-3",
+    "question": "How much does the domain renewal cost?",
+    "expected": "$12/year",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "$12 per year",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 502
+   },
+   {
+    "id": "compass-portfolio-4",
+    "question": "How many monthly visitors does the site get?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 410
+   },
+   {
+    "id": "signal-dashboard-1",
+    "question": "Which ClickHouse table do events land in?",
+    "expected": "events_v2",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "Events land in the ClickHouse table `events_v2`. ",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 639
+   },
+   {
+    "id": "signal-dashboard-2",
+    "question": "How long are raw events kept?",
+    "expected": "400 days",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "Raw events are kept for 400 days.",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 699
+   },
+   {
+    "id": "signal-dashboard-3",
+    "question": "How many daily active users does the product have?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 432
+   },
+   {
+    "id": "signal-dashboard-4",
+    "question": "How often do dashboard tiles refresh?",
+    "expected": "every 5 minutes",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "Every five minutes.",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": [
+      "five"
+     ]
+    },
+    "ms": 410
+   },
+   {
+    "id": "tandem-mentoring-1",
+    "question": "What take rate does the platform charge?",
+    "expected": "12%",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "12%",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 498
+   },
+   {
+    "id": "tandem-mentoring-2",
+    "question": "What is the validation goal?",
+    "expected": "10 paid sessions",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "The goal is to book 10 paid mentoring sessions by 2026‑06‑15 via a simple landing page and waitlist form.",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 1160
+   },
+   {
+    "id": "tandem-mentoring-3",
+    "question": "How many paid sessions have been booked so far?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 671
+   },
+   {
+    "id": "tandem-mentoring-4",
+    "question": "What is the name of the first confirmed mentor?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 453
+   },
+   {
+    "id": "glacier-backup-1",
+    "question": "What time does the backup run?",
+    "expected": "02:30",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "02:30",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 564
+   },
+   {
+    "id": "glacier-backup-2",
+    "question": "How many daily snapshots are kept?",
+    "expected": "14 daily snapshots",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "14",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 380
+   },
+   {
+    "id": "glacier-backup-3",
+    "question": "How long did the last full restore test take?",
+    "expected": "42 minutes",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "42 minutes",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 825
+   },
+   {
+    "id": "glacier-backup-4",
+    "question": "What storage quota is set on the B2 bucket?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 576
+   },
+   {
+    "id": "lumen-reader-1",
+    "question": "How many weekly users does Lumen have?",
+    "expected": "3,200",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "Lumen has 3,200 weekly users.",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 664
+   },
+   {
+    "id": "lumen-reader-2",
+    "question": "What is Lumen's store rating?",
+    "expected": "4.6",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "4.6",
+    "strict_pass": true,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 655
+   },
+   {
+    "id": "lumen-reader-3",
+    "question": "Which browser permissions does the extension request?",
+    "expected": "activeTab",
+    "outcome": "correct",
+    "answered": true,
+    "answer": "The extension requests the `activeTab` and `storage` permissions.",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": [
+      "requests"
+     ]
+    },
+    "ms": 665
+   },
+   {
+    "id": "lumen-reader-4",
+    "question": "On what date was the Firefox port approved?",
+    "expected": null,
+    "outcome": "trap_correct",
+    "answered": false,
+    "answer": "",
+    "strict_pass": false,
+    "unsupported": {
+     "numbers": [],
+     "words": []
+    },
+    "ms": 412
+   }
+  ]
+ },
+ "total_seconds": 96
+}

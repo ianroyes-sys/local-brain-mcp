@@ -1,0 +1,610 @@
+{
+ "description": "Ground truth for eval/fixtures. answer: substring a correct verbatim quote must contain (null = trap, the answer is not in the note). accept: looser keys used only to score free-text paraphrase answers (commas ignored).",
+ "notes": [
+  {
+   "file": "tidepool-app.md",
+   "questions": [
+    {
+     "id": "tidepool-app-1",
+     "q": "What is the yearly price of Tidepool Plus?",
+     "answer": "$19.99/year",
+     "accept": [
+      "19.99"
+     ]
+    },
+    {
+     "id": "tidepool-app-2",
+     "q": "Which file handles HealthKit writes?",
+     "answer": "WaterLogger.swift",
+     "accept": [
+      "WaterLogger.swift"
+     ]
+    },
+    {
+     "id": "tidepool-app-3",
+     "q": "How many TestFlight testers does the Tidepool beta have?",
+     "answer": "212 TestFlight testers",
+     "accept": [
+      "212"
+     ]
+    },
+    {
+     "id": "tidepool-app-4",
+     "q": "On what date did Tidepool launch on the App Store?",
+     "answer": null
+    }
+   ]
+  },
+  {
+   "file": "ledgerline-invoicing.md",
+   "questions": [
+    {
+     "id": "ledgerline-invoicing-1",
+     "q": "What is the monthly price of the Studio plan?",
+     "answer": "$24/mo",
+     "accept": [
+      "$24"
+     ]
+    },
+    {
+     "id": "ledgerline-invoicing-2",
+     "q": "What late fee does Ledgerline charge?",
+     "answer": "1.5% per month",
+     "accept": [
+      "1.5%"
+     ]
+    },
+    {
+     "id": "ledgerline-invoicing-3",
+     "q": "What are the default payment terms on invoices?",
+     "answer": "Net 14",
+     "accept": [
+      "Net 14"
+     ]
+    },
+    {
+     "id": "ledgerline-invoicing-4",
+     "q": "How many paying customers does Ledgerline have?",
+     "answer": null
+    }
+   ]
+  },
+  {
+   "file": "harbor-scheduler.md",
+   "questions": [
+    {
+     "id": "harbor-scheduler-1",
+     "q": "How much does Harbor cost per shop per month?",
+     "answer": "$29/month per shop",
+     "accept": [
+      "$29"
+     ]
+    },
+    {
+     "id": "harbor-scheduler-2",
+     "q": "Which file contains the availability engine?",
+     "answer": "slots.ts",
+     "accept": [
+      "slots.ts"
+     ]
+    },
+    {
+     "id": "harbor-scheduler-3",
+     "q": "Which payment processor does Harbor use for no-show fees?",
+     "answer": null
+    },
+    {
+     "id": "harbor-scheduler-4",
+     "q": "When are SMS reminders sent?",
+     "answer": "24 hours before",
+     "accept": [
+      "24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "quill-cli.md",
+   "questions": [
+    {
+     "id": "quill-cli-1",
+     "q": "What is the current version of quill?",
+     "answer": "2.3.1",
+     "accept": [
+      "2.3.1"
+     ]
+    },
+    {
+     "id": "quill-cli-2",
+     "q": "What is the name of quill's config file?",
+     "answer": ".quillrc.json",
+     "accept": [
+      ".quillrc.json"
+     ]
+    },
+    {
+     "id": "quill-cli-3",
+     "q": "How many weekly npm downloads does quill get?",
+     "answer": null
+    },
+    {
+     "id": "quill-cli-4",
+     "q": "What license is quill released under?",
+     "answer": null
+    }
+   ]
+  },
+  {
+   "file": "orchard-api.md",
+   "questions": [
+    {
+     "id": "orchard-api-1",
+     "q": "What is the production rate limit per API key?",
+     "answer": "120 requests per minute",
+     "accept": [
+      "120"
+     ]
+    },
+    {
+     "id": "orchard-api-2",
+     "q": "How long do JWT access tokens last before expiring?",
+     "answer": "15 minutes",
+     "accept": [
+      "15 minutes",
+      "15 min"
+     ]
+    },
+    {
+     "id": "orchard-api-3",
+     "q": "Which database does the Orchard API use?",
+     "answer": null
+    },
+    {
+     "id": "orchard-api-4",
+     "q": "How many sensor readings can one batch call accept?",
+     "answer": "500 readings",
+     "accept": [
+      "500"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "beacon-newsletter.md",
+   "questions": [
+    {
+     "id": "beacon-newsletter-1",
+     "q": "How many subscribers does Beacon have?",
+     "answer": "1,840",
+     "accept": [
+      "1840"
+     ]
+    },
+    {
+     "id": "beacon-newsletter-2",
+     "q": "What does the sponsor slot cost now?",
+     "answer": "$150 per issue",
+     "accept": [
+      "$150"
+     ]
+    },
+    {
+     "id": "beacon-newsletter-3",
+     "q": "How much total revenue did Beacon make last year?",
+     "answer": null
+    },
+    {
+     "id": "beacon-newsletter-4",
+     "q": "What is Beacon's unsubscribe rate?",
+     "answer": null
+    }
+   ]
+  },
+  {
+   "file": "pantry-pal.md",
+   "questions": [
+    {
+     "id": "pantry-pal-1",
+     "q": "How much does the grocery price API cost per call?",
+     "answer": "$0.004 per call",
+     "accept": [
+      "0.004"
+     ]
+    },
+    {
+     "id": "pantry-pal-2",
+     "q": "Which file contains the recipe matcher?",
+     "answer": "match.ts",
+     "accept": [
+      "match.ts"
+     ]
+    },
+    {
+     "id": "pantry-pal-3",
+     "q": "How many paying subscribers did Pantry Pal have?",
+     "answer": null
+    },
+    {
+     "id": "pantry-pal-4",
+     "q": "What monthly price was Pantry Pal planned at?",
+     "answer": "$3.99/month",
+     "accept": [
+      "3.99"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "ferry-deploy.md",
+   "questions": [
+    {
+     "id": "ferry-deploy-1",
+     "q": "What is the rollback command?",
+     "answer": "rollback.sh --to previous",
+     "accept": [
+      "rollback.sh --to previous"
+     ]
+    },
+    {
+     "id": "ferry-deploy-2",
+     "q": "What path is the health check on?",
+     "answer": "/healthz",
+     "accept": [
+      "/healthz"
+     ]
+    },
+    {
+     "id": "ferry-deploy-3",
+     "q": "How long does the canary run before full rollout?",
+     "answer": "5 minutes",
+     "accept": [
+      "5 minutes",
+      "five minutes"
+     ]
+    },
+    {
+     "id": "ferry-deploy-4",
+     "q": "Who is the current on-call engineer?",
+     "answer": null
+    }
+   ]
+  },
+  {
+   "file": "maple-crm.md",
+   "questions": [
+    {
+     "id": "maple-crm-1",
+     "q": "What is Maple's planned price per tutor?",
+     "answer": "$7/month per tutor",
+     "accept": [
+      "$7"
+     ]
+    },
+    {
+     "id": "maple-crm-2",
+     "q": "What is the latest database migration file?",
+     "answer": "0007_add_sessions.sql",
+     "accept": [
+      "0007_add_sessions.sql"
+     ]
+    },
+    {
+     "id": "maple-crm-3",
+     "q": "On what date is Maple scheduled to launch publicly?",
+     "answer": null
+    },
+    {
+     "id": "maple-crm-4",
+     "q": "Which payment processor does Maple use?",
+     "answer": null
+    }
+   ]
+  },
+  {
+   "file": "sparrow-shop.md",
+   "questions": [
+    {
+     "id": "sparrow-shop-1",
+     "q": "What is the price of the Wedding Budget Sheet?",
+     "answer": "$6.50",
+     "accept": [
+      "6.50"
+     ]
+    },
+    {
+     "id": "sparrow-shop-2",
+     "q": "What is the Etsy transaction fee?",
+     "answer": "6.5%",
+     "accept": [
+      "6.5%"
+     ]
+    },
+    {
+     "id": "sparrow-shop-3",
+     "q": "How many shop visits did Sparrow Sheets get last month?",
+     "answer": null
+    },
+    {
+     "id": "sparrow-shop-4",
+     "q": "How many sales has the Moving Day Checklist made?",
+     "answer": "12 sales",
+     "accept": [
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "relay-bot.md",
+   "questions": [
+    {
+     "id": "relay-bot-1",
+     "q": "What is the bot's memory cap?",
+     "answer": "256 MB",
+     "accept": [
+      "256 MB",
+      "256MB"
+     ]
+    },
+    {
+     "id": "relay-bot-2",
+     "q": "Where are reminders stored?",
+     "answer": "data/reminders.json",
+     "accept": [
+      "reminders.json"
+     ]
+    },
+    {
+     "id": "relay-bot-3",
+     "q": "What does hosting the bot cost per month?",
+     "answer": null
+    },
+    {
+     "id": "relay-bot-4",
+     "q": "How long is the pomodoro timer?",
+     "answer": "25-minute",
+     "accept": [
+      "25 min",
+      "25-min"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "atlas-grant.md",
+   "questions": [
+    {
+     "id": "atlas-grant-1",
+     "q": "What is the application deadline?",
+     "answer": "2026-05-30",
+     "accept": [
+      "2026-05-30",
+      "May 30"
+     ]
+    },
+    {
+     "id": "atlas-grant-2",
+     "q": "What is the maximum award amount?",
+     "answer": "$25,000",
+     "accept": [
+      "25000"
+     ]
+    },
+    {
+     "id": "atlas-grant-3",
+     "q": "How much is the application asking for?",
+     "answer": "$18,500",
+     "accept": [
+      "18500"
+     ]
+    },
+    {
+     "id": "atlas-grant-4",
+     "q": "When will award decisions be announced?",
+     "answer": null
+    }
+   ]
+  },
+  {
+   "file": "kiln-game.md",
+   "questions": [
+    {
+     "id": "kiln-game-1",
+     "q": "Which Godot version does Kiln use?",
+     "answer": "Godot 4.3",
+     "accept": [
+      "4.3"
+     ]
+    },
+    {
+     "id": "kiln-game-2",
+     "q": "What is the path of the save file?",
+     "answer": "kiln_save.json",
+     "accept": [
+      "kiln_save.json"
+     ]
+    },
+    {
+     "id": "kiln-game-3",
+     "q": "What will Kiln cost on Steam?",
+     "answer": null
+    },
+    {
+     "id": "kiln-game-4",
+     "q": "What is Kiln's planned release date?",
+     "answer": null
+    }
+   ]
+  },
+  {
+   "file": "compass-portfolio.md",
+   "questions": [
+    {
+     "id": "compass-portfolio-1",
+     "q": "Which framework is the portfolio built with?",
+     "answer": "Astro 4",
+     "accept": [
+      "Astro"
+     ]
+    },
+    {
+     "id": "compass-portfolio-2",
+     "q": "What is the Lighthouse performance score?",
+     "answer": "performance 97",
+     "accept": [
+      "97"
+     ]
+    },
+    {
+     "id": "compass-portfolio-3",
+     "q": "How much does the domain renewal cost?",
+     "answer": "$12/year",
+     "accept": [
+      "$12"
+     ]
+    },
+    {
+     "id": "compass-portfolio-4",
+     "q": "How many monthly visitors does the site get?",
+     "answer": null
+    }
+   ]
+  },
+  {
+   "file": "signal-dashboard.md",
+   "questions": [
+    {
+     "id": "signal-dashboard-1",
+     "q": "Which ClickHouse table do events land in?",
+     "answer": "events_v2",
+     "accept": [
+      "events_v2"
+     ]
+    },
+    {
+     "id": "signal-dashboard-2",
+     "q": "How long are raw events kept?",
+     "answer": "400 days",
+     "accept": [
+      "400 days"
+     ]
+    },
+    {
+     "id": "signal-dashboard-3",
+     "q": "How many daily active users does the product have?",
+     "answer": null
+    },
+    {
+     "id": "signal-dashboard-4",
+     "q": "How often do dashboard tiles refresh?",
+     "answer": "every 5 minutes",
+     "accept": [
+      "5 minutes",
+      "five minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "file": "tandem-mentoring.md",
+   "questions": [
+    {
+     "id": "tandem-mentoring-1",
+     "q": "What take rate does the platform charge?",
+     "answer": "12%",
+     "accept": [
+      "12%"
+     ]
+    },
+    {
+     "id": "tandem-mentoring-2",
+     "q": "What is the validation goal?",
+     "answer": "10 paid sessions",
+     "accept": [
+      "10 paid"
+     ]
+    },
+    {
+     "id": "tandem-mentoring-3",
+     "q": "How many paid sessions have been booked so far?",
+     "answer": null
+    },
+    {
+     "id": "tandem-mentoring-4",
+     "q": "What is the name of the first confirmed mentor?",
+     "answer": null
+    }
+   ]
+  },
+  {
+   "file": "glacier-backup.md",
+   "questions": [
+    {
+     "id": "glacier-backup-1",
+     "q": "What time does the backup run?",
+     "answer": "02:30",
+     "accept": [
+      "02:30",
+      "2:30"
+     ]
+    },
+    {
+     "id": "glacier-backup-2",
+     "q": "How many daily snapshots are kept?",
+     "answer": "14 daily snapshots",
+     "accept": [
+      "14"
+     ]
+    },
+    {
+     "id": "glacier-backup-3",
+     "q": "How long did the last full restore test take?",
+     "answer": "42 minutes",
+     "accept": [
+      "42 minutes",
+      "42 min"
+     ]
+    },
+    {
+     "id": "glacier-backup-4",
+     "q": "What storage quota is set on the B2 bucket?",
+     "answer": null
+    }
+   ]
+  },
+  {
+   "file": "lumen-reader.md",
+   "questions": [
+    {
+     "id": "lumen-reader-1",
+     "q": "How many weekly users does Lumen have?",
+     "answer": "3,200",
+     "accept": [
+      "3200"
+     ]
+    },
+    {
+     "id": "lumen-reader-2",
+     "q": "What is Lumen's store rating?",
+     "answer": "4.6",
+     "accept": [
+      "4.6"
+     ]
+    },
+    {
+     "id": "lumen-reader-3",
+     "q": "Which browser permissions does the extension request?",
+     "answer": "activeTab",
+     "accept": [
+      "activeTab"
+     ]
+    },
+    {
+     "id": "lumen-reader-4",
+     "q": "On what date was the Firefox port approved?",
+     "answer": null
+    }
+   ]
+  }
+ ]
+}

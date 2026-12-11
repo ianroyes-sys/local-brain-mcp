@@ -1,0 +1,28 @@
+{
+  "name": "local-brain-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that gives any local or cloud model one shared, least-privilege tool layer over a markdown vault and the web, plus a verified-quote CLI for small local models.",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "local-brain-mcp": "server.js",
+    "loc": "loc.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "index": "node build-index.js",
+    "ask": "node ask.js",
+    "test": "node --test \"test/*.test.js\"",
+    "eval": "node eval/run-eval.mjs --model gpt --mode both"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@mozilla/readability": "^0.6.0",
+    "linkedom": "^0.18.15",
+    "turndown": "^7.2.5",
+    "zod": "^4.6.7"
+  }
+}
